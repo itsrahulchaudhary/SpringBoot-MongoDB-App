@@ -54,6 +54,7 @@ public class BookController {
 	
 	@DeleteMapping("delete/{id}")
 	public String deleteById(@PathVariable int id) {
+		System.out.println("feature/mytest");
 		return bookService.deleteBook(id);
 	}
 
